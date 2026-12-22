@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>BotArena — Sealed-Bid Delivery Duels</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand" aria-label="BotArena">
+        <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true">
+          <rect x="2" y="2" width="32" height="32" rx="9" fill="#13233d" stroke="#38bdf8" stroke-width="2"/>
+          <path d="M10 22 L18 10 L26 22 Z" fill="#38bdf8"/>
+          <rect x="11" y="23" width="14" height="3.5" rx="1.5" fill="#f59e0b"/>
+        </svg>
+        <div>
+          <div class="brand-name">BOTARENA</div>
+          <div class="brand-sub">Sealed-bid delivery duels</div>
+        </div>
+      </div>
+
+      <nav class="tabs" role="tablist" aria-label="Screens">
+        <button class="tab-btn" type="button" role="tab" data-tab="arena" aria-selected="true">Arena</button>
+        <button class="tab-btn" type="button" role="tab" data-tab="replay" aria-selected="false">Replay</button>
+        <button class="tab-btn" type="button" role="tab" data-tab="leaderboard" aria-selected="false">Leaderboard</button>
+        <button class="tab-btn" type="button" role="tab" data-tab="compare" aria-selected="false">Version Compare</button>
+        <button class="tab-btn" type="button" role="tab" data-tab="developer" aria-selected="false">Developer</button>
+      </nav>
+
+      <div class="offline-pill" title="No network requests, seeded PRNG only">
+        <span class="status-dot"></span>
+        Offline · Deterministic
+      </div>
+    </header>
+
+    <main id="screen-root" class="screen-root" aria-live="polite"></main>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
